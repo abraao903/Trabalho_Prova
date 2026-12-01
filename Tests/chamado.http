@@ -1,0 +1,19 @@
+###
+GET http://localhost:5000/api/chamado/listar
+
+###
+POST http://localhost:5000/api/chamado/cadastrar
+Content-Type: application/json
+
+{
+    "descricao": "Trocar placa mãe"
+}
+
+###
+PATCH http://localhost:5000/api/chamado/alterar/1
+
+###
+GET http://localhost:5000/api/chamado/naoresolvidos
+
+###
+GET http://localhost:5000/api/chamado/resolvidos
